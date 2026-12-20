@@ -10,7 +10,7 @@ Dự án này được tạo bởi [Khiêm Đoàn](https://github.com/khiemdoan)
 
 | Lottery (Xổ số) | Loto (Lô tô) |
 | :------------: | :----------: |
-| <table><tr><td>Date (Ngày)</td><td>19-12-2026</td></tr><tr><td>Special (Giải đặc biệt)</td><td>18347</td></tr><tr><td>First (Giải nhất)</td><td>87376</td></tr><tr><td>Second (Giải nhì)</td><td>81347, 25092</td></tr><tr><td rowspan="2">Third (Giải ba)</td><td>89536, 90966, 20464</td></tr><tr><td>23936, 38607, 46343</td></tr><tr><td>Fourth (Giải tư)</td><td>7523, 5578, 8023, 2427</td></tr><tr><td rowspan="2">Fifth (Giải năm)</td><td>7003, 3027, 0073</td></tr><tr><td>2766, 3124, 9987</td></tr><tr><td>Sixth (Giải sáu)</td><td>737, 586, 565</td></tr><tr><td>Seventh (Giải bảy)</td><td>58, 04, 55, 14</td></tr></table> | <table><tr><td>First (Đầu)</td><td>Last (Đuôi)</td></tr><tr><td>0</td><td>3, 4, 7</td></tr><tr><td>1</td><td>4</td></tr><tr><td>2</td><td>3, 3, 4, 7, 7</td></tr><tr><td>3</td><td>6, 6, 7</td></tr><tr><td>4</td><td>3, 7, 7</td></tr><tr><td>5</td><td>5, 8</td></tr><tr><td>6</td><td>4, 5, 6, 6</td></tr><tr><td>7</td><td>3, 6, 8</td></tr><tr><td>8</td><td>6, 7</td></tr><tr><td>9</td><td>2</td></tr></table> |
+| <table><tr><td>Date (Ngày)</td><td>20-12-2026</td></tr><tr><td>Special (Giải đặc biệt)</td><td>67795</td></tr><tr><td>First (Giải nhất)</td><td>40002</td></tr><tr><td>Second (Giải nhì)</td><td>35191, 03575</td></tr><tr><td rowspan="2">Third (Giải ba)</td><td>00615, 18343, 70142</td></tr><tr><td>84401, 41797, 61339</td></tr><tr><td>Fourth (Giải tư)</td><td>8588, 0804, 1114, 8611</td></tr><tr><td rowspan="2">Fifth (Giải năm)</td><td>4932, 3205, 8443</td></tr><tr><td>2423, 6138, 6349</td></tr><tr><td>Sixth (Giải sáu)</td><td>481, 784, 603</td></tr><tr><td>Seventh (Giải bảy)</td><td>04, 93, 48, 62</td></tr></table> | <table><tr><td>First (Đầu)</td><td>Last (Đuôi)</td></tr><tr><td>0</td><td>1, 2, 3, 4, 4, 5</td></tr><tr><td>1</td><td>1, 4, 5</td></tr><tr><td>2</td><td>3</td></tr><tr><td>3</td><td>2, 8, 9</td></tr><tr><td>4</td><td>2, 3, 3, 8, 9</td></tr><tr><td>5</td><td>-</td></tr><tr><td>6</td><td>2</td></tr><tr><td>7</td><td>5</td></tr><tr><td>8</td><td>1, 4, 8</td></tr><tr><td>9</td><td>1, 3, 5, 7</td></tr></table> |
 
 ## Data (Dữ liệu)
 
@@ -64,30 +64,32 @@ Kỳ này không có số khan nào vừa về (ngưỡng: chữ số vắng ≥
 
 | Chữ số | Vắng liên tiếp | Lần cuối xuất hiện | Độ hiếm của chuỗi |
 |:------:|:--------------:|:------------------:|:-----------------:|
-| 6 | 14 kỳ | 05-12-2026 | 5.23% |
-| 2 | 12 kỳ | 07-12-2026 | 7.98% |
-| 5 | 9 kỳ | 10-12-2026 | 15.01% |
-| 8 | 6 kỳ | 13-12-2026 | 28.24% |
-| 1 | 4 kỳ | 15-12-2026 | 43.05% |
-| 9 | 3 kỳ | 16-12-2026 | 53.14% |
-| 0 | 1 kỳ | 18-12-2026 | 81.00% |
-| 3 | 1 kỳ | 18-12-2026 | 81.00% |
-| 4 | 0 kỳ | 19-12-2026 | 100.00% |
-| 7 | 0 kỳ | 19-12-2026 | 100.00% |
+| 6 :warning: | 15 kỳ | 05-12-2026 | 4.24% |
+| 2 | 13 kỳ | 07-12-2026 | 6.46% |
+| 8 | 7 kỳ | 13-12-2026 | 22.88% |
+| 1 | 5 kỳ | 15-12-2026 | 34.87% |
+| 0 | 2 kỳ | 18-12-2026 | 65.61% |
+| 3 | 2 kỳ | 18-12-2026 | 65.61% |
+| 4 | 1 kỳ | 19-12-2026 | 81.00% |
+| 7 | 1 kỳ | 19-12-2026 | 81.00% |
+| 5 | 0 kỳ | 20-12-2026 | 100.00% |
+| 9 | 0 kỳ | 20-12-2026 | 100.00% |
 
   <h3>Chữ số của giải bảy kỳ mới nhất</h3>
 
-Giải bảy kỳ này: `58`, `04`, `55`, `14` — gồm các chữ số **0**, **1**, **4**, **5**, **8**.
+Giải bảy kỳ này: `04`, `93`, `48`, `62` — gồm các chữ số **0**, **2**, **3**, **4**, **6**, **8**, **9**.
 
 Giải bảy quay trước giải đặc biệt vài phút nên hay bị nghĩ là có liên hệ. Đo trên toàn bộ lịch sử thì không: mỗi chữ số của giải bảy xuất hiện ở 2 số cuối giải đặc biệt đúng 19% số kỳ, bằng đúng mức của một chữ số lấy ngẫu nhiên.
 
 | Chữ số | Vắng liên tiếp | Lần cuối xuất hiện | Độ hiếm của chuỗi |
 |:------:|:--------------:|:------------------:|:-----------------:|
-| 5 | 9 kỳ | 10-12-2026 | 15.01% |
-| 8 | 6 kỳ | 13-12-2026 | 28.24% |
-| 1 | 4 kỳ | 15-12-2026 | 43.05% |
-| 0 | 1 kỳ | 18-12-2026 | 81.00% |
-| 4 | 0 kỳ | 19-12-2026 | 100.00% |
+| 6 :warning: | 15 kỳ | 05-12-2026 | 4.24% |
+| 2 | 13 kỳ | 07-12-2026 | 6.46% |
+| 8 | 7 kỳ | 13-12-2026 | 22.88% |
+| 0 | 2 kỳ | 18-12-2026 | 65.61% |
+| 3 | 2 kỳ | 18-12-2026 | 65.61% |
+| 4 | 1 kỳ | 19-12-2026 | 81.00% |
+| 9 | 0 kỳ | 20-12-2026 | 100.00% |
 
   <h3>Chu kỳ A, B của giải bảy thứ nhất</h3>
 
@@ -95,9 +97,9 @@ Biến cố: chữ số **A** (hàng chục) và **B** (hàng đơn vị) của 
 
 | Biến cố | Tỉ lệ/kỳ | Lượt trúng | Đang trượt | Lần trúng gần nhất | TB cách | Trung vị | 90% ≤ | Dài nhất | Ngưỡng báo |
 |:-------:|:--------:|:----------:|:----------:|:------------------:|:-------:|:--------:|:-----:|:--------:|:----------:|
-| **Chỉ A** | 19.3% | 1476 | **4 kỳ** | 15-12-2026 | 5.2 kỳ | 4 | 11 | 45 | 14 kỳ |
-| **Chỉ B** | 19.2% | 1471 | **2 kỳ** | 17-12-2026 | 5.2 kỳ | 4 | 11 | 34 | 15 kỳ |
-| **A hoặc B** | 35.0% | 2678 | **2 kỳ** | 17-12-2026 | 2.9 kỳ | 2 | 6 | 21 | 5 kỳ |
+| **Chỉ A** | 19.3% | 1476 | **5 kỳ** | 15-12-2026 | 5.2 kỳ | 4 | 11 | 45 | 14 kỳ |
+| **Chỉ B** | 19.2% | 1471 | **3 kỳ** | 17-12-2026 | 5.2 kỳ | 4 | 11 | 34 | 15 kỳ |
+| **A hoặc B** | 35.0% | 2678 | **3 kỳ** | 17-12-2026 | 2.9 kỳ | 2 | 6 | 21 | 5 kỳ |
 
 Ngưỡng của **A hoặc B** đặt ở mức báo sớm 5 kỳ theo yêu cầu (độ hiếm ~11,6% — sẽ kêu vài lần mỗi tháng); A và B riêng lẻ theo mức hiếm 5% (15 kỳ). Chạm ngưỡng nghĩa là chuỗi chờ đã dài so với nhịp lịch sử — nó KHÔNG làm kỳ tới dễ trúng hơn.
 
@@ -119,9 +121,9 @@ Cột phải tăng dần chỉ vì càng nhiều kỳ thì càng nhiều lượt
 <details>
   <summary><h2>Analysis of one-year Loto results (Phân tích kết quả lô tô trong 1 năm)</h2></summary>
 
-  Max: 126. Min: 79.
+  Max: 126. Min: 80.
 
-  Mean: 97.47. Standard deviation: 9.68.
+  Mean: 97.47. Standard deviation: 9.67.
 
   <h3>Detail (Chi tiết)</h3>
 
