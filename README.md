@@ -10,7 +10,7 @@ Dự án này được tạo bởi [Khiêm Đoàn](https://github.com/khiemdoan)
 
 | Lottery (Xổ số) | Loto (Lô tô) |
 | :------------: | :----------: |
-| <table><tr><td>Date (Ngày)</td><td>22-12-2026</td></tr><tr><td>Special (Giải đặc biệt)</td><td>47422</td></tr><tr><td>First (Giải nhất)</td><td>24804</td></tr><tr><td>Second (Giải nhì)</td><td>61070, 91823</td></tr><tr><td rowspan="2">Third (Giải ba)</td><td>64088, 00866, 73845</td></tr><tr><td>02347, 82837, 19346</td></tr><tr><td>Fourth (Giải tư)</td><td>8814, 1573, 4181, 9156</td></tr><tr><td rowspan="2">Fifth (Giải năm)</td><td>7121, 9082, 4677</td></tr><tr><td>7833, 4332, 1598</td></tr><tr><td>Sixth (Giải sáu)</td><td>714, 238, 701</td></tr><tr><td>Seventh (Giải bảy)</td><td>93, 38, 52, 46</td></tr></table> | <table><tr><td>First (Đầu)</td><td>Last (Đuôi)</td></tr><tr><td>0</td><td>1, 4</td></tr><tr><td>1</td><td>4, 4</td></tr><tr><td>2</td><td>1, 2, 3</td></tr><tr><td>3</td><td>2, 3, 7, 8, 8</td></tr><tr><td>4</td><td>5, 6, 6, 7</td></tr><tr><td>5</td><td>2, 6</td></tr><tr><td>6</td><td>6</td></tr><tr><td>7</td><td>0, 3, 7</td></tr><tr><td>8</td><td>1, 2, 8</td></tr><tr><td>9</td><td>3, 8</td></tr></table> |
+| <table><tr><td>Date (Ngày)</td><td>23-12-2026</td></tr><tr><td>Special (Giải đặc biệt)</td><td>85622</td></tr><tr><td>First (Giải nhất)</td><td>82876</td></tr><tr><td>Second (Giải nhì)</td><td>08845, 35881</td></tr><tr><td rowspan="2">Third (Giải ba)</td><td>53644, 12154, 88199</td></tr><tr><td>96725, 74913, 83178</td></tr><tr><td>Fourth (Giải tư)</td><td>3052, 9575, 6502, 2955</td></tr><tr><td rowspan="2">Fifth (Giải năm)</td><td>3406, 3633, 1301</td></tr><tr><td>5796, 6261, 6850</td></tr><tr><td>Sixth (Giải sáu)</td><td>493, 497, 557</td></tr><tr><td>Seventh (Giải bảy)</td><td>54, 08, 38, 35</td></tr></table> | <table><tr><td>First (Đầu)</td><td>Last (Đuôi)</td></tr><tr><td>0</td><td>1, 2, 6, 8</td></tr><tr><td>1</td><td>3</td></tr><tr><td>2</td><td>2, 5</td></tr><tr><td>3</td><td>3, 5, 8</td></tr><tr><td>4</td><td>4, 5</td></tr><tr><td>5</td><td>0, 2, 4, 4, 5, 7</td></tr><tr><td>6</td><td>1</td></tr><tr><td>7</td><td>5, 6, 8</td></tr><tr><td>8</td><td>1</td></tr><tr><td>9</td><td>3, 6, 7, 9</td></tr></table> |
 
 ## Data (Dữ liệu)
 
@@ -59,41 +59,35 @@ Mỗi chữ số nằm trong đúng **19/100** số hai chữ số, nên xác su
 
   <h3>Số khan vừa về kỳ này</h3>
 
-| Vừa về | Vắng trước đó | Lần cuối trước chuỗi | Độ hiếm của chuỗi vừa dứt |
-|:------:|:-------------:|:--------------------:|:-------------------------:|
-| chữ số **2** | 14 kỳ | 07-12-2026 | 5.2% |
-
-Chuỗi khan đã kết thúc — bảng tổng kết quá khứ, không làm số vừa về dễ hay khó ra hơn ở kỳ tới.
+Kỳ này không có số khan nào vừa về (ngưỡng: chữ số vắng ≥ 10 kỳ, con số vắng ≥ 230 kỳ).
 
 
 | Chữ số | Vắng liên tiếp | Lần cuối xuất hiện | Độ hiếm của chuỗi |
 |:------:|:--------------:|:------------------:|:-----------------:|
-| 6 :warning: | 17 kỳ | 05-12-2026 | 2.78% |
-| 8 | 9 kỳ | 13-12-2026 | 15.01% |
-| 1 | 7 kỳ | 15-12-2026 | 22.88% |
-| 0 | 4 kỳ | 18-12-2026 | 43.05% |
-| 4 | 3 kỳ | 19-12-2026 | 53.14% |
-| 7 | 3 kỳ | 19-12-2026 | 53.14% |
-| 9 | 2 kỳ | 20-12-2026 | 65.61% |
-| 3 | 1 kỳ | 21-12-2026 | 81.00% |
-| 5 | 1 kỳ | 21-12-2026 | 81.00% |
-| 2 | 0 kỳ | 22-12-2026 | 100.00% |
+| 6 :warning: | 18 kỳ | 05-12-2026 | 2.25% |
+| 8 | 10 kỳ | 13-12-2026 | 12.16% |
+| 1 | 8 kỳ | 15-12-2026 | 18.53% |
+| 0 | 5 kỳ | 18-12-2026 | 34.87% |
+| 4 | 4 kỳ | 19-12-2026 | 43.05% |
+| 7 | 4 kỳ | 19-12-2026 | 43.05% |
+| 9 | 3 kỳ | 20-12-2026 | 53.14% |
+| 3 | 2 kỳ | 21-12-2026 | 65.61% |
+| 5 | 2 kỳ | 21-12-2026 | 65.61% |
+| 2 | 0 kỳ | 23-12-2026 | 100.00% |
 
   <h3>Chữ số của giải bảy kỳ mới nhất</h3>
 
-Giải bảy kỳ này: `93`, `38`, `52`, `46` — gồm các chữ số **2**, **3**, **4**, **5**, **6**, **8**, **9**.
+Giải bảy kỳ này: `54`, `08`, `38`, `35` — gồm các chữ số **0**, **3**, **4**, **5**, **8**.
 
 Giải bảy quay trước giải đặc biệt vài phút nên hay bị nghĩ là có liên hệ. Đo trên toàn bộ lịch sử thì không: mỗi chữ số của giải bảy xuất hiện ở 2 số cuối giải đặc biệt đúng 19% số kỳ, bằng đúng mức của một chữ số lấy ngẫu nhiên.
 
 | Chữ số | Vắng liên tiếp | Lần cuối xuất hiện | Độ hiếm của chuỗi |
 |:------:|:--------------:|:------------------:|:-----------------:|
-| 6 :warning: | 17 kỳ | 05-12-2026 | 2.78% |
-| 8 | 9 kỳ | 13-12-2026 | 15.01% |
-| 4 | 3 kỳ | 19-12-2026 | 53.14% |
-| 9 | 2 kỳ | 20-12-2026 | 65.61% |
-| 3 | 1 kỳ | 21-12-2026 | 81.00% |
-| 5 | 1 kỳ | 21-12-2026 | 81.00% |
-| 2 | 0 kỳ | 22-12-2026 | 100.00% |
+| 8 | 10 kỳ | 13-12-2026 | 12.16% |
+| 0 | 5 kỳ | 18-12-2026 | 34.87% |
+| 4 | 4 kỳ | 19-12-2026 | 43.05% |
+| 3 | 2 kỳ | 21-12-2026 | 65.61% |
+| 5 | 2 kỳ | 21-12-2026 | 65.61% |
 
   <h3>Chu kỳ A, B của giải bảy thứ nhất</h3>
 
@@ -101,9 +95,9 @@ Biến cố: chữ số **A** (hàng chục) và **B** (hàng đơn vị) của 
 
 | Biến cố | Tỉ lệ/kỳ | Lượt trúng | Đang trượt | Lần trúng gần nhất | TB cách | Trung vị | 90% ≤ | Dài nhất | Ngưỡng báo |
 |:-------:|:--------:|:----------:|:----------:|:------------------:|:-------:|:--------:|:-----:|:--------:|:----------:|
-| **Chỉ A** | 19.3% | 1477 | **1 kỳ** | 21-12-2026 | 5.2 kỳ | 4 | 11 | 45 | 14 kỳ |
-| **Chỉ B** | 19.2% | 1472 | **1 kỳ** | 21-12-2026 | 5.2 kỳ | 4 | 11 | 34 | 15 kỳ |
-| **A hoặc B** | 35.0% | 2679 | **1 kỳ** | 21-12-2026 | 2.9 kỳ | 2 | 6 | 21 | 5 kỳ |
+| **Chỉ A** | 19.3% | 1477 | **2 kỳ** | 21-12-2026 | 5.2 kỳ | 4 | 11 | 45 | 14 kỳ |
+| **Chỉ B** | 19.2% | 1472 | **2 kỳ** | 21-12-2026 | 5.2 kỳ | 4 | 11 | 34 | 15 kỳ |
+| **A hoặc B** | 35.0% | 2679 | **2 kỳ** | 21-12-2026 | 2.9 kỳ | 2 | 6 | 21 | 5 kỳ |
 
 Ngưỡng của **A hoặc B** đặt ở mức báo sớm 5 kỳ theo yêu cầu (độ hiếm ~11,6% — sẽ kêu vài lần mỗi tháng); A và B riêng lẻ theo mức hiếm 5% (15 kỳ). Chạm ngưỡng nghĩa là chuỗi chờ đã dài so với nhịp lịch sử — nó KHÔNG làm kỳ tới dễ trúng hơn.
 
@@ -125,9 +119,9 @@ Cột phải tăng dần chỉ vì càng nhiều kỳ thì càng nhiều lượt
 <details>
   <summary><h2>Analysis of one-year Loto results (Phân tích kết quả lô tô trong 1 năm)</h2></summary>
 
-  Max: 127. Min: 79.
+  Max: 128. Min: 79.
 
-  Mean: 97.47. Standard deviation: 9.63.
+  Mean: 97.47. Standard deviation: 9.67.
 
   <h3>Detail (Chi tiết)</h3>
 
