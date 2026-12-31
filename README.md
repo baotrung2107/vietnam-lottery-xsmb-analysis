@@ -10,7 +10,7 @@ Dự án này được tạo bởi [Khiêm Đoàn](https://github.com/khiemdoan)
 
 | Lottery (Xổ số) | Loto (Lô tô) |
 | :------------: | :----------: |
-| <table><tr><td>Date (Ngày)</td><td>30-12-2026</td></tr><tr><td>Special (Giải đặc biệt)</td><td>50607</td></tr><tr><td>First (Giải nhất)</td><td>00450</td></tr><tr><td>Second (Giải nhì)</td><td>50039, 00051</td></tr><tr><td rowspan="2">Third (Giải ba)</td><td>90393, 93244, 87260</td></tr><tr><td>70560, 94983, 97310</td></tr><tr><td>Fourth (Giải tư)</td><td>4201, 6134, 2697, 3463</td></tr><tr><td rowspan="2">Fifth (Giải năm)</td><td>1494, 4607, 6845</td></tr><tr><td>6788, 9346, 5104</td></tr><tr><td>Sixth (Giải sáu)</td><td>450, 902, 064</td></tr><tr><td>Seventh (Giải bảy)</td><td>83, 72, 06, 25</td></tr></table> | <table><tr><td>First (Đầu)</td><td>Last (Đuôi)</td></tr><tr><td>0</td><td>1, 2, 4, 6, 7, 7</td></tr><tr><td>1</td><td>0</td></tr><tr><td>2</td><td>5</td></tr><tr><td>3</td><td>4, 9</td></tr><tr><td>4</td><td>4, 5, 6</td></tr><tr><td>5</td><td>0, 0, 1</td></tr><tr><td>6</td><td>0, 0, 3, 4</td></tr><tr><td>7</td><td>2</td></tr><tr><td>8</td><td>3, 3, 8</td></tr><tr><td>9</td><td>3, 4, 7</td></tr></table> |
+| <table><tr><td>Date (Ngày)</td><td>31-12-2026</td></tr><tr><td>Special (Giải đặc biệt)</td><td>65294</td></tr><tr><td>First (Giải nhất)</td><td>85380</td></tr><tr><td>Second (Giải nhì)</td><td>02763, 39457</td></tr><tr><td rowspan="2">Third (Giải ba)</td><td>26409, 47126, 01256</td></tr><tr><td>50427, 32218, 58230</td></tr><tr><td>Fourth (Giải tư)</td><td>2331, 2701, 2044, 4663</td></tr><tr><td rowspan="2">Fifth (Giải năm)</td><td>5221, 1579, 2721</td></tr><tr><td>0496, 2011, 8830</td></tr><tr><td>Sixth (Giải sáu)</td><td>239, 158, 849</td></tr><tr><td>Seventh (Giải bảy)</td><td>90, 03, 72, 27</td></tr></table> | <table><tr><td>First (Đầu)</td><td>Last (Đuôi)</td></tr><tr><td>0</td><td>1, 3, 9</td></tr><tr><td>1</td><td>1, 8</td></tr><tr><td>2</td><td>1, 1, 6, 7, 7</td></tr><tr><td>3</td><td>0, 0, 1, 9</td></tr><tr><td>4</td><td>4, 9</td></tr><tr><td>5</td><td>6, 7, 8</td></tr><tr><td>6</td><td>3, 3</td></tr><tr><td>7</td><td>2, 9</td></tr><tr><td>8</td><td>0</td></tr><tr><td>9</td><td>0, 4, 6</td></tr></table> |
 
 ## Data (Dữ liệu)
 
@@ -61,40 +61,37 @@ Mỗi chữ số nằm trong đúng **19/100** số hai chữ số, nên xác su
 
 | Vừa về | Vắng trước đó | Lần cuối trước chuỗi | Độ hiếm của chuỗi vừa dứt |
 |:------:|:-------------:|:--------------------:|:-------------------------:|
-| số **07** :warning: | 467 kỳ | 14-09-2025 | 0.9% |
-| chữ số **0** | 11 kỳ | 18-12-2026 | 9.8% |
+| chữ số **9** | 10 kỳ | 20-12-2026 | 12.2% |
 
 Chuỗi khan đã kết thúc — bảng tổng kết quá khứ, không làm số vừa về dễ hay khó ra hơn ở kỳ tới.
 
 
 | Chữ số | Vắng liên tiếp | Lần cuối xuất hiện | Độ hiếm của chuỗi |
 |:------:|:--------------:|:------------------:|:-----------------:|
-| 9 | 10 kỳ | 20-12-2026 | 12.16% |
-| 2 | 7 kỳ | 23-12-2026 | 22.88% |
-| 1 | 5 kỳ | 25-12-2026 | 34.87% |
-| 3 | 4 kỳ | 26-12-2026 | 43.05% |
-| 8 | 3 kỳ | 27-12-2026 | 53.14% |
-| 6 | 2 kỳ | 28-12-2026 | 65.61% |
-| 4 | 1 kỳ | 29-12-2026 | 81.00% |
-| 5 | 1 kỳ | 29-12-2026 | 81.00% |
-| 0 | 0 kỳ | 30-12-2026 | 100.00% |
-| 7 | 0 kỳ | 30-12-2026 | 100.00% |
+| 2 | 8 kỳ | 23-12-2026 | 18.53% |
+| 1 | 6 kỳ | 25-12-2026 | 28.24% |
+| 3 | 5 kỳ | 26-12-2026 | 34.87% |
+| 8 | 4 kỳ | 27-12-2026 | 43.05% |
+| 6 | 3 kỳ | 28-12-2026 | 53.14% |
+| 5 | 2 kỳ | 29-12-2026 | 65.61% |
+| 0 | 1 kỳ | 30-12-2026 | 81.00% |
+| 7 | 1 kỳ | 30-12-2026 | 81.00% |
+| 4 | 0 kỳ | 31-12-2026 | 100.00% |
+| 9 | 0 kỳ | 31-12-2026 | 100.00% |
 
   <h3>Chữ số của giải bảy kỳ mới nhất</h3>
 
-Giải bảy kỳ này: `83`, `72`, `06`, `25` — gồm các chữ số **0**, **2**, **3**, **5**, **6**, **7**, **8**.
+Giải bảy kỳ này: `90`, `03`, `72`, `27` — gồm các chữ số **0**, **2**, **3**, **7**, **9**.
 
 Giải bảy quay trước giải đặc biệt vài phút nên hay bị nghĩ là có liên hệ. Đo trên toàn bộ lịch sử thì không: mỗi chữ số của giải bảy xuất hiện ở 2 số cuối giải đặc biệt đúng 19% số kỳ, bằng đúng mức của một chữ số lấy ngẫu nhiên.
 
 | Chữ số | Vắng liên tiếp | Lần cuối xuất hiện | Độ hiếm của chuỗi |
 |:------:|:--------------:|:------------------:|:-----------------:|
-| 2 | 7 kỳ | 23-12-2026 | 22.88% |
-| 3 | 4 kỳ | 26-12-2026 | 43.05% |
-| 8 | 3 kỳ | 27-12-2026 | 53.14% |
-| 6 | 2 kỳ | 28-12-2026 | 65.61% |
-| 5 | 1 kỳ | 29-12-2026 | 81.00% |
-| 0 | 0 kỳ | 30-12-2026 | 100.00% |
-| 7 | 0 kỳ | 30-12-2026 | 100.00% |
+| 2 | 8 kỳ | 23-12-2026 | 18.53% |
+| 3 | 5 kỳ | 26-12-2026 | 34.87% |
+| 0 | 1 kỳ | 30-12-2026 | 81.00% |
+| 7 | 1 kỳ | 30-12-2026 | 81.00% |
+| 9 | 0 kỳ | 31-12-2026 | 100.00% |
 
   <h3>Chu kỳ A, B của giải bảy thứ nhất</h3>
 
@@ -102,9 +99,9 @@ Biến cố: chữ số **A** (hàng chục) và **B** (hàng đơn vị) của 
 
 | Biến cố | Tỉ lệ/kỳ | Lượt trúng | Đang trượt | Lần trúng gần nhất | TB cách | Trung vị | 90% ≤ | Dài nhất | Ngưỡng báo |
 |:-------:|:--------:|:----------:|:----------:|:------------------:|:-------:|:--------:|:-----:|:--------:|:----------:|
-| **Chỉ A** | 19.3% | 1479 | **2 kỳ** | 28-12-2026 | 5.2 kỳ | 4 | 11 | 45 | 14 kỳ |
-| **Chỉ B** | 19.2% | 1474 | **4 kỳ** | 26-12-2026 | 5.2 kỳ | 4 | 11 | 34 | 15 kỳ |
-| **A hoặc B** | 35.0% | 2682 | **2 kỳ** | 28-12-2026 | 2.9 kỳ | 2 | 6 | 21 | 5 kỳ |
+| **Chỉ A** | 19.3% | 1480 | **0 kỳ** | 31-12-2026 | 5.2 kỳ | 4 | 11 | 45 | 14 kỳ |
+| **Chỉ B** | 19.2% | 1474 | **5 kỳ** | 26-12-2026 | 5.2 kỳ | 4 | 11 | 34 | 15 kỳ |
+| **A hoặc B** | 35.0% | 2683 | **0 kỳ** | 31-12-2026 | 2.9 kỳ | 2 | 6 | 21 | 5 kỳ |
 
 Ngưỡng của **A hoặc B** đặt ở mức báo sớm 5 kỳ theo yêu cầu (độ hiếm ~11,6% — sẽ kêu vài lần mỗi tháng); A và B riêng lẻ theo mức hiếm 5% (15 kỳ). Chạm ngưỡng nghĩa là chuỗi chờ đã dài so với nhịp lịch sử — nó KHÔNG làm kỳ tới dễ trúng hơn.
 
@@ -126,9 +123,9 @@ Cột phải tăng dần chỉ vì càng nhiều kỳ thì càng nhiều lượt
 <details>
   <summary><h2>Analysis of one-year Loto results (Phân tích kết quả lô tô trong 1 năm)</h2></summary>
 
-  Max: 126. Min: 78.
+  Max: 126. Min: 77.
 
-  Mean: 97.47. Standard deviation: 9.53.
+  Mean: 97.47. Standard deviation: 9.56.
 
   <h3>Detail (Chi tiết)</h3>
 
